@@ -55,6 +55,10 @@ Merging
 ![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/GitHub%20Example%203.jpg)
 Here we see that we we enter a pull request, we can assign reviewers to it to get approval to merge with head-release. 
 
+***
+Now, after getting the pull request approved, the changes from the testing branch show up in the master branch:
+![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/GitHub%20Example%204.jpg)
+
 
 
 
