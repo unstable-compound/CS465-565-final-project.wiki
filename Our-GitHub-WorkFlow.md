@@ -43,21 +43,21 @@ Here is an arbitrary example from our codebase.
 
 Now there is a new branch on GitHub which prompts us to view it and/or initiate a pull request. You can see in the image below that now there are 2 branches instead of 1 and that there is a prompt to initiate a pull request whenever we are ready. 
 
-![GitHub Example 1](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/GitHub%20Example%201.jpg)
+![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/images_for_wiki/GitHub%20Example%201.jpg)
 
 ***
 Also of note is the fact that my new file _testing_branch.txt_ is nowhere to be seen on the master branch. In the next figure we can see that if we navigate to the new branch, my file is indeed being tracked. 
-![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/GitHub%20Example%202.jpg)
+![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/images_for_wiki/GitHub%20Example%202.jpg)
 
 
 ***
 Merging
-![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/GitHub%20Example%203.jpg)
+![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/images_for_wiki/GitHub%20Example%203.jpg)
 Here we see that we we enter a pull request, we can assign reviewers to it to get approval to merge with head-release. 
 
 ***
 Now, after getting the pull request approved, the changes from the testing branch show up in the master branch:
-![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/GitHub%20Example%204.jpg)
+![](https://raw.githubusercontent.com/xc5kxc/CS465-565-final-project/head-release/images_for_wiki/GitHub%20Example%204.jpg)
 
 
 
