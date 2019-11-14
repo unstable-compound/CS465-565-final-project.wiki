@@ -1,6 +1,6 @@
-Welcome to the CS465-565-final-project GitHub Workflow wiki!
+# Welcome to the CS465-565-final-project GitHub Workflow wiki!
 
-# Stage One - Update Your Sandbox to Newest Release
+## Stage One - Update Your Sandbox to Newest Release
 
 
 If you have not initialized the git repo:
@@ -10,7 +10,7 @@ If you have already cloned, and/or just need to update to newest change:
 * `My_Sandbox\CS465-565-final-project$ git pull`
 
 
-# Stage Two - Make Changes and Merging Them
+## Stage Two - Make Changes and Merging Them
 
 Before making changes, you will need to create a branch, because **pushing to head-release directly will fail** as a result of our rule to enforce code-review and branching/merging. 
 
