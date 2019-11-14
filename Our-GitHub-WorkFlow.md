@@ -16,6 +16,9 @@ Before making changes, you will need to create a branch, because **pushing to he
 
 About branches: [3.1 Git Branching - Branches in a Nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 
+
+
+
 ***
 Two Step:
 * Create Branch: `$ git branch <branch_name>` 
@@ -29,6 +32,9 @@ Now make the changes you plan to make, staging and committing as usual.
 ***
 **Push your new branch:**
 * `git push -u origin <branch_name>`
+***
+**NOTE:** You can also create branches via the GitHub interface, and then switch to that branch once you update your working directory.
+***
 
 Now you are tracking your changes on the remote repository, and the branch is available on GitHub to initiate a pull request. You may continue development on this branch as you normally would until the changes you are making are done. When you are ready for your code to merge into `head-release` just initiate a pull request on GitHub.  
 
