@@ -4,10 +4,10 @@ Welcome to the CS465-565-final-project GitHub Workflow wiki!
 
 
 If you have not initialized the git repo:
-`My_Sandbox$ git clone https://github.com/xc5kxc/CS465-565-final-project.git`
+* `My_Sandbox$ git clone https://github.com/xc5kxc/CS465-565-final-project.git`
 
 If you have already cloned, and/or just need to update to newest change:
-`My_Sandbox\CS465-565-final-project$ git pull`
+* `My_Sandbox\CS465-565-final-project$ git pull`
 
 
 # Stage Two - Make Changes and Merging Them
