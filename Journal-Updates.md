@@ -8,3 +8,12 @@ Today I spent some time establishing some examples for our wiki regarding our wo
 
 ***
 For the landing page, I am using bootstrap to set up the layout, both for ease of use, and because we need to rapidly deploy the front end so we can build and test the back-end within a reasonable time span. 
+
+***
+## Entry 2
+* Dev: Curtis
+* Date: 11/16
+
+Finished the prototype version of the landing page. Next we need to link together the landing page and the feature pages. 
+
+We also need to start getting our back end established and connected to the front end. 
