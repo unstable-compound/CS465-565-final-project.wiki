@@ -17,3 +17,14 @@ For the landing page, I am using bootstrap to set up the layout, both for ease o
 Finished the prototype version of the landing page. Next we need to link together the landing page and the feature pages. 
 
 We also need to start getting our back end established and connected to the front end. 
+
+
+#Integrating Front-End and Polishing the Layout
+## Entry 1
+* Dev: Curtis
+* Date: 11/21
+
+I started tying the different pages together now, and I am polishing some of it up as well. 
+
+### Difficulties
+The styles of the different pages seem really similar, but for some reason I have had difficulty getting a particular Bootstrap element to render the same on one of them. 
