@@ -21,6 +21,15 @@ We also need to start getting our back end established and connected to the fron
 ***
 
 ***
+# Carpool Buddy Page 
+## Entry 1
+* Dev: Curtis
+* Date: 11/22
+
+I have started putting together the Carpool buddy page, including getting the google API placeholder into the page.
+
+### Difficulties
+Figuring out how to do the things we actually want to do with the google maps API will probably be more difficult than I anticipated. This is partly do to the lack of familiarity I still have with JS. Also, creating lists of users who are currently looking for a ride or looking for a rider seems like it is going to be difficult as well. 
 
 
 # Integrating Front-End and Polishing the Layout
